@@ -1,1 +1,1 @@
-"""Starter calculator package. Complete the remaining chapters."""
+"""CLI calculator: operations, calculations, commands, and a terminal loop."""

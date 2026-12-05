@@ -72,7 +72,7 @@ The failed `divide 1 0` is not in history. Pressing Ctrl+D (end of input) also p
 
 46 tests cover all four operations (decimals, negatives, zero), division by zero, the factory, the abstract class, swapping operations, the commands and history (success, no entry after failure, empty, order, returned copy), and the CLI (each operation, unknown command, wrong operand counts, invalid numbers, divide by zero, continuing after errors, history, exit, EOF). CLI tests use `monkeypatch` for input and `capsys` for output.
 
-Successful run with 100% line coverage: [ADD ACTIONS RUN LINK]
+Successful run with 100% line coverage (enforced by `--cov-fail-under=100`): [Calculator tests #1](https://github.com/Jefferson2036-droid/is218-calculator-patterns/actions/runs/47567704173)
 
 ## Coverage exclusions
 
